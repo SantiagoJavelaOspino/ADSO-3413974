@@ -1,0 +1,19 @@
+<mxfile host="app.diagrams.net" modified="2026-12-03T18:30:00.000Z" agent="ADSO-3413974" version="24.7.0">
+  <diagram id="despliegue-g3" name="Despliegue Variante B - Gestion Neiva">
+    <mxGraphModel dx="1280" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="680">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="Sede 1 (Centro Neiva): Kit POS #1 + App Web PWA React 19" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#1d4ed8;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="25" y="80" width="275" height="220" as="geometry"/></mxCell>
+        <mxCell id="3" value="Sede 2 (Surabasto/Norte): Kit POS #2 + App Web PWA React 19" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#1d4ed8;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="25" y="355" width="275" height="220" as="geometry"/></mxCell>
+        <mxCell id="4" value="DigitalOcean VPS 4vCPU/8GB: Nginx TLS 1.3 + Backend FastAPI + Redis 7 (TCP 6379)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f3ff;strokeColor=#6d28d9;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="440" y="130" width="350" height="420" as="geometry"/></mxCell>
+        <mxCell id="5" value="DigitalOcean Managed PostgreSQL 16 (TCP 5432 red privada) + Respaldos Spaces (RPO 6h v1.1 / RTO 30m)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ecfdf5;strokeColor=#0f766e;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="885" y="130" width="345" height="240" as="geometry"/></mxCell>
+        <mxCell id="6" value="Servicios SaaS Externos: Monitor Uptime /health + Notificaciones SMTP/WhatsApp + DNS .co" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#b45309;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="885" y="415" width="345" height="150" as="geometry"/></mxCell>
+        <mxCell id="7" value="HTTPS 443 (TLS 1.3)" style="edgeStyle=none;html=1;endArrow=classic;strokeColor=#1d4ed8;" edge="1" parent="1" source="2" target="4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="8" value="HTTPS 443 (TLS 1.3)" style="edgeStyle=none;html=1;endArrow=classic;strokeColor=#1d4ed8;" edge="1" parent="1" source="3" target="4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="9" value="TCP 5432 (Red Privada TLS)" style="edgeStyle=none;html=1;endArrow=classic;strokeColor=#0f766e;" edge="1" parent="1" source="4" target="5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="10" value="HTTPS 443" style="edgeStyle=none;html=1;dashed=1;endArrow=classic;strokeColor=#b45309;" edge="1" parent="1" source="4" target="6"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="680" viewBox="0 0 1280 680">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a8a"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="680" fill="#ffffff"/>
+  <rect x="0" y="0" width="1280" height="46" fill="#0f172a"/>
+  <text x="20" y="29" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">B3 · Diagrama de Despliegue Ajustado (Variante B: 2 Sedes + DigitalOcean + 120 Usuarios / 30 Concurrentes)</text>
+  <text x="1260" y="29" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#cbd5e1">@SantiagoJavelaOspino · G3-P2</text>
+
+  <!-- Sede 1 -->
+  <rect x="25" y="80" width="275" height="235" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="40" y="104" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">«device» Sede 1 (Centro Neiva)</text>
+  <rect x="45" y="120" width="235" height="75" rx="6" fill="#fff" stroke="#1e40af" stroke-width="1.5"/>
+  <text x="162" y="148" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">Kit POS #1 (FT-HW-02)</text>
+  <text x="162" y="168" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155">Terminal ≥10" · Lector 2D · Impresora 80mm</text>
+  <rect x="45" y="210" width="235" height="80" rx="6" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/>
+  <text x="162" y="242" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">«artifact» App Web PWA (React 19)</text>
+  <text x="162" y="264" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1e293b">~60 usuarios · Escáner ZXing / HID</text>
+
+  <!-- Sede 2 -->
+  <rect x="25" y="355" width="275" height="235" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="40" y="379" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">«device» Sede 2 (Surabasto / Norte)</text>
+  <rect x="45" y="395" width="235" height="75" rx="6" fill="#fff" stroke="#1e40af" stroke-width="1.5"/>
+  <text x="162" y="423" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">Kit POS #2 (FT-HW-02)</text>
+  <text x="162" y="443" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155">Terminal ≥10" · Lector 2D · Impresora 80mm</text>
+  <rect x="45" y="485" width="235" height="80" rx="6" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/>
+  <text x="162" y="517" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">«artifact» App Web PWA (React 19)</text>
+  <text x="162" y="539" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1e293b">~60 usuarios · Escáner ZXing / HID</text>
+
+  <!-- Cloud DigitalOcean -->
+  <rect x="415" y="75" width="840" height="540" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2" stroke-dasharray="8,5"/>
+  <text x="435" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Nube DigitalOcean (Región US-East · RTT ≤ 80 ms desde Neiva · SLA ≥ 99,9 %)</text>
+
+  <!-- Nodo App -->
+  <rect x="440" y="130" width="350" height="445" rx="8" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2"/>
+  <text x="455" y="154" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">«executionEnvironment» VPS 4vCPU / 8GB (FT-HW-01)</text>
+  <rect x="462" y="175" width="306" height="75" rx="6" fill="#fff" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="615" y="205" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">Nginx Proxy Inverso + TLS 1.3</text>
+  <text x="615" y="226" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155">Firewall (solo 443) · Rate Limit · /health</text>
+
+  <rect x="462" y="270" width="306" height="125" rx="6" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="615" y="298" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">Backend FastAPI + SQLAlchemy 2.0 (FT-SW-01)</text>
+  <text x="615" y="320" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1e293b">CompAutenticacionRBAC (JWT + Argon2id)</text>
+  <text x="615" y="340" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1e293b">CompCatalogoInventario · CompVentasPOS (Fachada)</text>
+  <text x="615" y="360" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1e293b">CompAlertasReportes (+ Reporte sin rotación v1.1)</text>
+
+  <rect x="462" y="415" width="306" height="135" rx="6" fill="#fff7ed" stroke="#c2410c" stroke-width="1.5"/>
+  <text x="615" y="445" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">«executionEnvironment» Valkey / Redis 7</text>
+  <text x="615" y="468" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155">Puerto TCP 6379 (Red Privada)</text>
+  <text x="615" y="490" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155">Caché catálogo por id_tienda (latencia ≤ 1,5 s)</text>
+  <text x="615" y="512" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155">Planificador diario alertas (vencimiento ≤ 15 días)</text>
+
+  <!-- Nodo BD -->
+  <rect x="885" y="130" width="345" height="245" rx="8" fill="#ecfdf5" stroke="#0f766e" stroke-width="2"/>
+  <text x="900" y="154" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">«executionEnvironment» Managed DB (FT-SW-02)</text>
+  <rect x="907" y="175" width="300" height="105" rx="6" fill="#fff" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="1057" y="203" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">PostgreSQL 16 Administrado</text>
+  <text x="1057" y="225" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155">11 tablas 3FN · Bloqueo FOR UPDATE</text>
+  <text x="1057" y="246" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#334155">Sin IP pública · Cifrado AES-256</text>
+  <rect x="907" y="295" width="300" height="62" rx="6" fill="#dcfce7" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="1057" y="321" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">Respaldos Spaces (v1.0: 24h / v1.1: RPO ≤ 6h)</text>
+  <text x="1057" y="341" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#166534">RTO ≤ 30 min · Prueba mensual de restauración</text>
+
+  <!-- Servicios externos -->
+  <rect x="885" y="415" width="345" height="160" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="900" y="440" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Servicios SaaS Externos (A4)</text>
+  <text x="905" y="472" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#1e293b">• Monitor Externo Uptime (/health cada 60 s)</text>
+  <text x="905" y="500" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#1e293b">• Notificaciones SMTP / WhatsApp API</text>
+  <text x="905" y="528" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#1e293b">• DNS Dominio .co + Let's Encrypt TLS 1.3</text>
+
+  <!-- Conexiones -->
+  <line x1="300" y1="210" x2="440" y2="210" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="370" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">HTTPS 443 (TLS 1.3)</text>
+  <line x1="300" y1="485" x2="440" y2="235" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="355" y="385" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">HTTPS 443 (TLS 1.3)</text>
+  <line x1="790" y1="245" x2="885" y2="245" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="837" y="233" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0f766e">TCP 5432 TLS</text>
+  <line x1="790" y1="470" x2="885" y2="470" stroke="#b45309" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+  <text x="837" y="458" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#b45309">HTTPS 443</text>
+</svg>
