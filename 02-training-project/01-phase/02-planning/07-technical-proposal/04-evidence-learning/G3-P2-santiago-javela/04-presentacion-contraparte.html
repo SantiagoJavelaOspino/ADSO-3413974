@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B4 · Presentación a la Contraparte — Gestión Neiva POS SaaS (10 Diapositivas)</title>
+  <style>
+    :root { --bg:#0f172a; --card:#ffffff; --primary:#1d4ed8; --accent:#0f766e; --warn:#b45309; --text:#1e293b; --muted:#64748b; }
+    * { box-sizing:border-box; font-family:'Segoe UI', system-ui, sans-serif; }
+    body { margin:0; background:var(--bg); color:var(--text); padding:24px 16px 60px; }
+    .topbar { max-width:980px; margin:0 auto 20px; color:#e2e8f0; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; }
+    .slide { max-width:980px; margin:0 auto 28px; background:var(--card); border-radius:14px; overflow:hidden; box-shadow:0 12px 30px rgba(0,0,0,0.28); }
+    .slide-hdr { background:linear-gradient(135deg,#1e3a8a,#1d4ed8); color:#fff; padding:18px 26px; display:flex; justify-content:space-between; align-items:center; }
+    .slide-hdr h2 { margin:0; font-size:1.25rem; }
+    .slide-num { background:rgba(255,255,255,0.2); padding:4px 12px; border-radius:999px; font-size:0.82rem; font-weight:700; }
+    .slide-body { padding:24px 28px; line-height:1.55; }
+    .grid-2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+    .box { background:#f8fafc; border:1px solid #cbd5e1; border-radius:10px; padding:14px 16px; }
+    .box h3 { margin:0 0 8px; font-size:0.98rem; color:#0f172a; }
+    table { width:100%; border-collapse:collapse; font-size:0.9rem; }
+    th, td { border:1px solid #cbd5e1; padding:8px 10px; text-align:left; }
+    th { background:#e2e8f0; }
+    .kpi { font-size:1.45rem; font-weight:800; color:var(--primary); }
+    .tag { display:inline-block; background:#dcfce7; color:#166534; padding:3px 9px; border-radius:6px; font-size:0.8rem; font-weight:700; }
+    .note { font-size:0.85rem; color:var(--muted); margin-top:10px; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div><strong>B4 · Presentación a la Contraparte (10 Diapositivas · Guion 10 min)</strong> · Gestión Neiva POS SaaS</div>
+    <div>Autor: @SantiagoJavelaOspino · Variante B · 2026-12-03</div>
+  </div>
+
+  <!-- SLIDE 1 -->
+  <section class="slide">
+    <div class="slide-hdr"><h2>1. Portada y Propósito de la Negociación</h2><span class="slide-num">Diapositiva 1 / 10</span></div>
+    <div class="slide-body">
+      <h1 style="margin-top:0; color:#0f172a;">Gestión Neiva — Propuesta Técnica POS SaaS Multi-Tenant</h1>
+      <p>Solución integral de software, nube y hardware POS para <strong>2 sedes piloto</strong> (120 usuarios, 30 concurrentes, disponibilidad 99,5 %).</p>
+      <div class="grid-2">
+        <div class="box"><h3>Objetivo de la negociación</h3>Aprobar el alcance Fase 1, presupuesto dentro del tope ($70M COP) y cronograma de 52 días hábiles para iniciar desarrollo.</div>
+        <div class="box"><h3>Posición ideal / Posición mínima / MAAN</h3>
+          <strong>Ideal:</strong> $64.540.000 (v1.0) o $67.620.000 (con RPO 6h + ANS 2h) sin DIAN.<br>
+          <strong>Mínima:</strong> No bajar margen del 12 % ni aceptar alcance DIAN dentro del tope.<br>
+          <strong>MAAN (BATNA):</strong> Ejecutar únicamente piloto software SaaS sin hardware ni soporte extendido (~$56M) o diferir contrato a Fase 2.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 2 -->
+  <section class="slide">
+    <div class="slide-hdr"><h2>2. El Problema del Negocio en las 2 Sedes</h2><span class="slide-num">Diapositiva 2 / 10</span></div>
+    <div class="slide-body grid-2">
+      <div class="box"><h3>Dolores actuales</h3>
+        <ul>
+          <li>Pérdida de capital por productos perecederos vencidos sin alerta previa.</li>
+          <li>Quiebres de stock en productos de alta rotación por control en cuadernos.</li>
+          <li>Riesgo de sobreventa y errores de cobro en horas pico de caja.</li>
+          <li>Desconocimiento de la utilidad neta real al cierre diario.</li>
+        </ul>
+      </div>
+      <div class="box"><h3>Impacto medible esperado</h3>
+        <ul>
+          <li><strong>0 sobreventas</strong> con bloqueo transaccional real.</li>
+          <li><strong>Alertas automáticas ≤ 15 días</strong> antes del vencimiento de lotes.</li>
+          <li><strong>Cobros en ≤ 1,5 s</strong> escaneando códigos EAN/UPC.</li>
+          <li><strong>Cuadre de caja en 1 clic</strong> exportable a Excel.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 3 -->
+  <section class="slide">
+    <div class="slide-hdr"><h2>3. Beneficios Clave para el Cliente</h2><span class="slide-num">Diapositiva 3 / 10</span></div>
+    <div class="slide-body grid-2">
+      <div class="box"><h3>Continuidad y control en tiempo real</h3>Aislamiento estricto por sede, control de roles (Admin/Cajero), respaldo automático y baja lógica para auditoría contable.</div>
+      <div class="box"><h3>Inversión optimizada sin ataduras de marca</h3>Stack Open Source sin costosas licencias por usuario, hardware modular reemplazable y nube administrada DigitalOcean (ahorro de $6,16M vs. AWS a 36 meses).</div>
+    </div>
+  </section>
+
+  <!-- SLIDE 4 -->
+  <section class="slide">
+    <div class="slide-hdr"><h2>4. Solución Técnica y Arquitectura (Variante B)</h2><span class="slide-num">Diapositiva 4 / 10</span></div>
+    <div class="slide-body">
+      <p><strong>Monolito Modular en 4 Capas</strong> (Presentación PWA → Fachada <code>PosVentaFacade</code> → Dominio Puro con Patrón Estrategia → PostgreSQL 16 + Redis 7).</p>
+      <ul>
+        <li><strong>2 Sedes:</strong> 2 kits hardware POS (terminal ≥ 10", lector 2D HID, impresora térmica 80 mm ESC/POS) conectados por <strong>HTTPS 443 (TLS 1.3)</strong>.</li>
+        <li><strong>Nube DigitalOcean:</strong> VPS 4 vCPU / 8 GB / 160 GB NVMe + Managed PostgreSQL 16 en red privada (TCP 5432) + Redis 7 (TCP 6379).</li>
+        <li><strong>Cumplimiento legal verificado:</strong> Ley 1581/2012, Ley 23/1982, Decisión Andina 351/1993, Ley 1273/2009 e ISO/IEC 25010:2023.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SLIDE 5 -->
+  <section class="slide">
+    <div class="slide-hdr"><h2>5. Comparativo de Proveedores y Ahorro TCO (36 Meses)</h2><span class="slide-num">Diapositiva 5 / 10</span></div>
+    <div class="slide-body">
+      <table>
+        <thead><tr><th>Categoría</th><th>Alternativa recomendada</th><th>TCO 36 m</th><th>Mejor descartada</th><th>TCO 36 m</th><th>Ahorro 36 m</th></tr></thead>
+        <tbody>
+          <tr><td>Nube + BD Administrada</td><td><strong>DigitalOcean (4,40/5)</strong></td><td>$11.200.000</td><td>AWS Lightsail+RDS (3,80/5)</td><td>$17.360.000</td><td><strong>$6.160.000</strong></td></tr>
+          <tr><td>Hardware POS (2 sedes)</td><td><strong>Kit Modular Compatible (4,75/5)</strong></td><td>$4.400.000</td><td>Cadena Retail Nacional (4,45/5)</td><td>$5.350.000</td><td><strong>$950.000</strong></td></tr>
+        </tbody>
+      </table>
+      <p class="note">Todas las alternativas cumplen al 100 % las fichas técnicas sin exigir marcas comerciales (TRM $4.000 COP/USD).</p>
+    </div>
+  </section>
+
+  <!-- SLIDE 6 -->
+  <section class="slide">
+    <div class="slide-hdr"><h2>6. Inversión y Presupuesto Año 1 (Dentro del Tope $70M)</h2><span class="slide-num">Diapositiva 6 / 10</span></div>
+    <div class="slide-body grid-2">
+      <div class="box"><h3>Propuesta Base v1.0</h3>
+        Subtotal 5 categorías: $43.100.000<br>
+        Contingencia (6,96 %, 4 riesgos): $3.000.000<br>
+        Costo total: $46.100.000<br>
+        Margen 15 % s/precio + IVA 19 %:<br>
+        <div class="kpi">$64.540.000 COP</div>
+        <span class="tag">Bajo tope: -$5.460.000</span>
+      </div>
+      <div class="box"><h3>Forma de Pago por Hitos</h3>
+        <ul>
+          <li><strong>30 %</strong> Firma de contrato e inicio (H1)</li>
+          <li><strong>30 %</strong> Entrega POS funcional en pruebas (H2)</li>
+          <li><strong>30 %</strong> Despliegue en 2 sedes y capacitación (H3)</li>
+          <li><strong>10 %</strong> Acta final de recepción (H4)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 7 -->
+  <section class="slide">
+    <div class="slide-hdr"><h2>7. Cronograma y Ruta Crítica (52 Días Hábiles)</h2><span class="slide-num">Diapositiva 7 / 10</span></div>
+    <div class="slide-body">
+      <p><strong>Ruta crítica (holgura = 0):</strong> T01 Arquitectura (5d) → T03 Auth/RBAC (6d) → T04 Catálogo (6d) → T06 POS PWA (9d) → T07 Ventas atómicas (7d) → T09 Panel financiero (5d) → T10 Pruebas carga/OWASP (6d) → T11 Despliegue/Capacitación (5d) → T12 Cierre (3d).</p>
+      <p><strong>Tareas en paralelo con holgura:</strong> Aprovisionamiento Nube (T02, 30d holgura), Compra Hardware POS (T05, 34d holgura) y Lotes/Alertas (T08, 10d holgura).</p>
+    </div>
+  </section>
+
+  <!-- SLIDE 8 -->
+  <section class="slide">
+    <div class="slide-hdr"><h2>8. Gestión de Riesgos y Acuerdos de Nivel de Servicio (ANS)</h2><span class="slide-num">Diapositiva 8 / 10</span></div>
+    <div class="slide-body grid-2">
+      <div class="box"><h3>Reserva de Contingencia ($3.000.000)</h3>
+        Calculada como suma exacta del Valor Esperado de 4 riesgos cubiertos: Conectividad móvil ($1,00M), Cambios de reglas ($1,05M), TRM ($0,50M) y Hardware ($0,45M).
+      </div>
+      <div class="box"><h3>Métricas ANS Garantizadas</h3>
+        Disponibilidad ≥ <strong>99,5 %</strong> mensual · Latencia POS ≤ <strong>1,5 s</strong> · RTO ≤ <strong>30 min</strong> · RPO ≤ <strong>24 h</strong> (mejorable a <strong>6 h</strong> en negociación) · Compensación mediante créditos de servicio.
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 9 -->
+  <section class="slide">
+    <div class="slide-hdr"><h2>9. Objeciones Anticipadas y Respuestas (4 Objeciones)</h2><span class="slide-num">Diapositiva 9 / 10</span></div>
+    <div class="slide-body">
+      <table>
+        <thead><tr><th>Objeción anticipada del cliente</th><th>Respuesta preparada con criterio objetivo</th></tr></thead>
+        <tbody>
+          <tr><td>1. «¿Por qué no incluir facturación electrónica DIAN de una vez?»</td><td>La certificación DIAN y datáfono añade >$18,5M y +30 días, rompiendo el tope de $70M. La arquitectura modular deja listo el puerto para Fase 2.</td></tr>
+          <tr><td>2. «Un respaldo cada 24 h puede hacernos perder ventas del día.»</td><td>Podemos activar respaldos incrementales cada <strong>6 horas</strong> por solo +$40.000/mes (+$672.000 Año 1 con IVA), manteniéndonos bajo $70M.</td></tr>
+          <tr><td>3. «Si falla la caja en fin de semana, 4 horas de soporte es mucho.»</td><td>Ofrecemos paquete de respuesta Severidad 1 en <strong>≤ 2 horas</strong> en horario comercial por +$100.000/mes (+$1.680.000 Año 1 con IVA).</td></tr>
+          <tr><td>4. «¿Qué pasa con nuestros datos si terminamos el contrato?»</td><td>El contrato garantiza que el cliente es dueño del 100 % de sus datos, con exportación completa en Excel/SQL sin penalidad.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SLIDE 10 -->
+  <section class="slide">
+    <div class="slide-hdr"><h2>10. Siguientes Pasos y Cierre</h2><span class="slide-num">Diapositiva 10 / 10</span></div>
+    <div class="slide-body">
+      <ol>
+        <li>Recoger y clasificar observaciones de la contraparte en el <strong>Acta de Validación (`05-acta-validacion.md`)</strong>.</li>
+        <li>Emitir <strong>Propuesta v1.1</strong>, presupuesto ajustado y ANS definitivo con los parámetros acordados.</li>
+        <li>Formalizar contrato (lista B6) e iniciar <strong>Hito H1</strong> la próxima semana.</li>
+      </ol>
+      <p class="note"><strong>Presentación realizada el 2026-12-03</strong> ante la contraparte <code>@Tomasberserk</code> (consta en <code>05-acta-validacion.md</code>).</p>
+    </div>
+  </section>
+</body>
+</html>
